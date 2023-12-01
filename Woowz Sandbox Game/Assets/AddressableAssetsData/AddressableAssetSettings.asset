@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
   m_Name: AddressableAssetSettings
   m_EditorClassIdentifier: 
-  m_DefaultGroup: 98eb2dcbf39d8ad478f23c330b4b5330
+  m_DefaultGroup: ae6f970095541fb47af48f67d520a8f5
   m_currentHash:
     serializedVersion: 2
     Hash: 00000000000000000000000000000000
@@ -53,6 +53,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 240c5693ad41a9d40b9f4d8e87bb3c70, type: 2}
   - {fileID: 11400000, guid: 45335b9783e69d449b7b33d625ad660c, type: 2}
   - {fileID: 11400000, guid: fede5bcccadf9f84297be8bd9525b8d4, type: 2}
+  - {fileID: 11400000, guid: 2774948a4a353d94ba5926860e86a1ec, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
